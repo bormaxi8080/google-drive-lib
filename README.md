@@ -31,3 +31,7 @@ Usage:
 > }
 >
 > }
+
+## License
+
+The [MIT License](LICENSE) covers `GoogleDrive.js` and `Logger.js`. Google Drive services and third-party packages retain their own terms.
